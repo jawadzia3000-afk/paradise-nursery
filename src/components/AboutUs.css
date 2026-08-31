@@ -1,0 +1,22 @@
+.about-us {
+  max-width: 800px;
+  margin: 3rem auto 0;
+  padding: 24px 32px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  color: #1b3a1f;
+  text-align: left;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.about-us h2 {
+  text-align: center;
+  color: #1b5e20;
+  margin-bottom: 1rem;
+}
+
+.about-us p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
